@@ -20,8 +20,17 @@ ad-hoc signed and is not notarized by Apple; see the
 [installation guide](https://github.com/alumia-brasil/alumia-br/blob/main/docs/instalacao.md)
 for current opening limitations.
 
-The Rust + Iced migration is still in development. This cask does not install an
-experimental Rust IDE. New download URLs and checksums require validated packages.
+The Rust + Iced migration is still in development. The
+[0.2.0-dev.1 CLI preview](https://github.com/alumia-brasil/alumia-br/releases/tag/v0.2.0-dev.1)
+is a separate manual download for macOS Apple Silicon, with no Iced GUI or AOT
+compiler. See the [preview guide](https://github.com/alumia-brasil/alumia-br/blob/main/docs/previa-rust.md)
+for commands, checksums, and limitations. Other targets compiled but failed to
+start because their native backends are not implemented yet.
+
+This cask continues to install the complete **0.1.0 IDE**. All user-facing Alumia
+downloads belong in [alumia-br releases](https://github.com/alumia-brasil/alumia-br/releases);
+the language and IDE source remains private. Changing the cask requires a
+validated macOS application package, not a CLI preview archive.
 
 ## dutop
 
