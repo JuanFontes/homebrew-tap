@@ -5,6 +5,24 @@
 
 Install native command-line tools without a build toolchain.
 
+## Alumia
+
+[**Alumia**](https://github.com/alumia-brasil/alumia-br) is a desktop IDE for learning
+programming in Brazilian Portuguese, with an offline interpreter and compiler.
+
+```sh
+brew install --cask juanfontes/tap/alumia
+```
+
+The cask installs **0.1.0 (C/Electron)** on macOS Sonoma (14) or later, selecting
+the Apple Silicon or Intel archive and verifying its SHA-256 checksum. The app is
+ad-hoc signed and is not notarized by Apple; see the
+[installation guide](https://github.com/alumia-brasil/alumia-br/blob/main/docs/instalacao.md)
+for current opening limitations.
+
+The Rust + Iced migration is still in development. This cask does not install an
+experimental Rust IDE. New download URLs and checksums require validated packages.
+
 ## dutop
 
 [**dutop**](https://github.com/JuanFontes/dutop) shows the largest immediate folders
