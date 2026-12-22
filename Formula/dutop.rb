@@ -1,29 +1,29 @@
 class Dutop < Formula
   desc "Big folders, big files, and complete disk usage in two ranked panels"
   homepage "https://github.com/JuanFontes/dutop"
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     depends_on macos: :ventura
     on_arm do
-      url "https://github.com/JuanFontes/dutop/releases/download/v0.3.2/dutop-0.3.2-aarch64-apple-darwin.tar.gz"
-      sha256 "82938080cd6f9d391bfc3d371c9868d1a635f0b43425674f71a26f7b8b949dbd"
+      url "https://github.com/JuanFontes/dutop/releases/download/v0.3.3/dutop-0.3.3-aarch64-apple-darwin.tar.gz"
+      sha256 "e2f1642301dc008b4c2b9eeac87e6f45cfc4674284b03185c0cc7eb3e8942afb"
     end
     on_intel do
-      url "https://github.com/JuanFontes/dutop/releases/download/v0.3.2/dutop-0.3.2-x86_64-apple-darwin.tar.gz"
-      sha256 "06fc41fc911e03342984cdeedbfaf932ed2a616ff27a8b63eb7064671118530f"
+      url "https://github.com/JuanFontes/dutop/releases/download/v0.3.3/dutop-0.3.3-x86_64-apple-darwin.tar.gz"
+      sha256 "efb48db0e08cbe2030639c5c3b82c3b8ec1af8b8372d09134f1994ccc94728e9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JuanFontes/dutop/releases/download/v0.3.2/dutop-0.3.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "31dfe4f1825be03410f017e13a7eebd13970935c002b6da3afa8e2a72142d8e1"
+      url "https://github.com/JuanFontes/dutop/releases/download/v0.3.3/dutop-0.3.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1c92bdb88744a7dc6ee3e66a6996fef9eb9660f48fcb5df89c841e23e52ba4b7"
     end
     on_intel do
-      url "https://github.com/JuanFontes/dutop/releases/download/v0.3.2/dutop-0.3.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4f8c10bcaef8d22c58ff921aee96486752577f2a016e528eb8bbe10a66fc406c"
+      url "https://github.com/JuanFontes/dutop/releases/download/v0.3.3/dutop-0.3.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ccdf4a550758ace42bad97113f557ba90cee9870d70ff56781f8dbfa015a7604"
     end
   end
 
