@@ -1,7 +1,7 @@
 class Curlimp < Formula
   desc "HTTP client with browser profiles and response exports"
   homepage "https://juanfontes.github.io/curlimp/"
-  version "0.5.2"
+  version "0.5.3"
   license "MIT"
 
   on_macos do
@@ -9,19 +9,19 @@ class Curlimp < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/JuanFontes/curlimp/releases/download/v0.5.2/curlimp-0.5.2-macos-arm64.tar.gz"
-      sha256 "5d4b70bb7bc7507061e1b681022dfa6b309a41a7d424a7c6bae243424df0d623"
+      url "https://github.com/JuanFontes/curlimp/releases/download/v0.5.3/curlimp-0.5.3-macos-arm64.tar.gz"
+      sha256 "170af59da7f2f747408e7e23a35811b8526903c6c1192ae5a671c846e3c9d502"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/JuanFontes/curlimp/releases/download/v0.5.2/curlimp-0.5.2-linux-amd64.tar.gz"
-      sha256 "57304096dae98248f9237f1233fe8c0c743db2a53bb495ea30c21c831a351fdd"
+      url "https://github.com/JuanFontes/curlimp/releases/download/v0.5.3/curlimp-0.5.3-linux-amd64.tar.gz"
+      sha256 "23e4623ae3228a5cd69a66da81961b8581928617a36ea85c481ceaa9ac90bb26"
     end
     on_arm do
-      url "https://github.com/JuanFontes/curlimp/releases/download/v0.5.2/curlimp-0.5.2-linux-arm64.tar.gz"
-      sha256 "0cd4b335c7058f8b33c23b64ebd25719b555cb319ca5b6e1a9110bb43463e49c"
+      url "https://github.com/JuanFontes/curlimp/releases/download/v0.5.3/curlimp-0.5.3-linux-arm64.tar.gz"
+      sha256 "cec0514ed1040a4e3c756bd4c956d5c0ca14c3df56cd01a11144b4ab32ca353f"
     end
   end
 
