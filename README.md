@@ -62,7 +62,7 @@ To diagnose a running installation, use a second terminal with the same settings
 secret-share doctor --port 5050 --data-dir "$HOME/.secret-share"
 ```
 
-Version 2.1.1 shows the remaining lifetime before a reveal. Reopening a used, expired or revoked link goes directly to the unavailable page. After `brew upgrade secret-share`, stop the old server and restart with the same data directory. Run `secret-share check --port 5050` again. Use the matching executable for servers through 2.0.2, which lack the readiness header.
+Version 2.2.0 adds Brazilian Portuguese, light and dark themes and native sharing on supported HTTPS devices. After `brew upgrade secret-share`, stop the old server and restart with the same data directory. Run `secret-share check --port 5050` again. Use the matching executable for servers through 2.0.2, which lack the readiness header.
 
 ## Shell completion
 
