@@ -56,7 +56,13 @@ secret-share serve --port 5050 --data-dir "$HOME/.secret-share"
 
 Open [127.0.0.1:5050](http://127.0.0.1:5050) on this computer. Check the running server from another terminal with `secret-share check --port 5050`. Press Ctrl+C in the first terminal to stop. Keep the data directory private and reuse it after upgrades. Uninstalling the formula leaves that directory in place. See the [HTTPS guide](https://github.com/JuanFontes/one-time-secret-share/blob/main/docs/guide.md#optional-https-access) for links that work across devices.
 
-After `brew upgrade secret-share`, stop the old server and start the updated executable with the same data directory. Run `secret-share check --port 5050` again. The 2.0.3 check expects a readiness header that older servers do not send.
+To diagnose a running installation, use a second terminal with the same settings. A local-only warning is expected for the command above.
+
+```sh
+secret-share doctor --port 5050 --data-dir "$HOME/.secret-share"
+```
+
+Version 2.1.0 also adds optional QR codes for sharing over HTTPS and a way to refresh expired preview forms. After `brew upgrade secret-share`, stop the old server and restart with the same data directory. Run `secret-share check --port 5050` again. Use the matching executable for servers through 2.0.2, which lack the readiness header.
 
 ## Shell completion
 
