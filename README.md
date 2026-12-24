@@ -51,10 +51,10 @@ dutop --top 4 ~/Downloads
 Start the [`secret-share` executable](Formula/secret-share.rb) from any working directory with a fixed location for the database and key.
 
 ```sh
-secret-share --data-dir "$HOME/.secret-share"
+secret-share serve --port 5050 --data-dir "$HOME/.secret-share"
 ```
 
-Open [127.0.0.1:5050](http://127.0.0.1:5050) on this computer. Press Ctrl+C to stop. Keep the data directory private and reuse it after upgrades. Uninstalling the formula leaves that directory in place. See the [HTTPS guide](https://github.com/JuanFontes/one-time-secret-share/blob/main/docs/guide.md#optional-https-access) for links that work across devices.
+Open [127.0.0.1:5050](http://127.0.0.1:5050) on this computer. Check the running server from another terminal with `secret-share check --port 5050`. Press Ctrl+C in the first terminal to stop. Keep the data directory private and reuse it after upgrades. Uninstalling the formula leaves that directory in place. See the [HTTPS guide](https://github.com/JuanFontes/one-time-secret-share/blob/main/docs/guide.md#optional-https-access) for links that work across devices.
 
 ## Shell completion
 
