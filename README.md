@@ -62,7 +62,7 @@ To diagnose a running installation, use a second terminal with the same settings
 secret-share doctor --port 5050 --data-dir "$HOME/.secret-share"
 ```
 
-Version 2.3.0 adds a language picker next to the theme control. Choose English, Brazilian Portuguese or Spanish, or follow the browser. After `brew upgrade secret-share`, stop the old server and restart with the same data directory. Run `secret-share check --port 5050` again. Use the matching executable for servers through 2.0.2, which lack the readiness header.
+Version 2.3.1 uses a black background with charcoal surfaces in dark mode. Choose Language or Idioma to follow the browser again. After `brew upgrade secret-share`, stop the old server and restart with the same data directory. Run `secret-share check --port 5050` again. Use the matching executable for servers through 2.0.2, which lack the readiness header.
 
 ## Shell completion
 
