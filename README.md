@@ -56,6 +56,8 @@ secret-share serve --port 5050 --data-dir "$HOME/.secret-share"
 
 Open [127.0.0.1:5050](http://127.0.0.1:5050) on this computer. Check the running server from another terminal with `secret-share check --port 5050`. Press Ctrl+C in the first terminal to stop. Keep the data directory private and reuse it after upgrades. Uninstalling the formula leaves that directory in place. See the [HTTPS guide](https://github.com/JuanFontes/one-time-secret-share/blob/main/docs/guide.md#optional-https-access) for links that work across devices.
 
+After `brew upgrade secret-share`, stop the old server and start the updated executable with the same data directory. Run `secret-share check --port 5050` again. The 2.0.3 check expects a readiness header that older servers do not send.
+
 ## Shell completion
 
 Curlimp includes Zsh profile completion. If your shell already loads Homebrew
