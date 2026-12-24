@@ -1,26 +1,26 @@
 class SecretShare < Formula
   desc "Share expiring messages through one-time links on a self-hosted server"
   homepage "https://juanfontes.github.io/one-time-secret-share/"
-  version "2.0.1"
+  version "2.0.2"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.0.1/secret-share-2.0.1-macos-arm64.tar.gz"
-      sha256 "0aed84a9d9fd43fc6fbc87a24f513c01e1ce02db4d0237e3c78609e35b509dbb"
+      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.0.2/secret-share-2.0.2-macos-arm64.tar.gz"
+      sha256 "89650b777c796361a9889fbe80fe2e05a36d89e51c77e44b3714d39ca38c63ec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.0.1/secret-share-2.0.1-linux-arm64.tar.gz"
-      sha256 "1daaa9a5ba4656c6a35612068fad45e334994199196df0fb08132f6b547c49a9"
+      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.0.2/secret-share-2.0.2-linux-arm64.tar.gz"
+      sha256 "8232aa1d8e1646a713cd7a565f6a52100c64bce9ef0e35cab4fecc7d8bc83042"
     end
     on_intel do
-      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.0.1/secret-share-2.0.1-linux-x86_64.tar.gz"
-      sha256 "148753de12f3b2d7f19ca50c6c374703ed53b169a2658f8c9f1d9c0f3ce59ad1"
+      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.0.2/secret-share-2.0.2-linux-x86_64.tar.gz"
+      sha256 "194ee2ff8e3c4bf9e1f8a7c28acbfb7c23fd61c352dd5685802cb05334711a2e"
     end
   end
 
@@ -32,7 +32,7 @@ class SecretShare < Formula
   def caveats
     <<~EOS
       Use the same private directory for your database and key on every start.
-        secret-share --data-dir "$HOME/.secret-share"
+        secret-share serve --port 5050 --data-dir "$HOME/.secret-share"
 
       Open http://127.0.0.1:5050 on this computer. Press Ctrl+C to stop.
     EOS
