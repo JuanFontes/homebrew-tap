@@ -1,26 +1,26 @@
 class SecretShare < Formula
   desc "Share expiring messages through one-time links on a self-hosted server"
   homepage "https://juanfontes.github.io/one-time-secret-share/"
-  version "2.3.1"
+  version "2.3.2"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.3.1/secret-share-2.3.1-macos-arm64.tar.gz"
-      sha256 "3bb141084c75088d12115039dc69686a595eecd955fece9a377c815d968f055a"
+      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.3.2/secret-share-2.3.2-macos-arm64.tar.gz"
+      sha256 "c073cd41f680737ffd154fcbb93515619c21d6aab2a79552025a8be911add021"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.3.1/secret-share-2.3.1-linux-arm64.tar.gz"
-      sha256 "00927c3340ba1c296e6d808fbdd11dc3deb5a8ab6d0069c0422833724a80c65f"
+      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.3.2/secret-share-2.3.2-linux-arm64.tar.gz"
+      sha256 "838db18c43f35d355d3bb08c952c9f87873e5f721e326acd162cbd02baf066d9"
     end
     on_intel do
-      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.3.1/secret-share-2.3.1-linux-x86_64.tar.gz"
-      sha256 "5c801eb2d7d5998a41cd12128e292ee6b3898fa6a970fa4b474c52eecd6eaac0"
+      url "https://github.com/JuanFontes/one-time-secret-share/releases/download/v2.3.2/secret-share-2.3.2-linux-x86_64.tar.gz"
+      sha256 "b04bd40b355c92d1f3a545bc39b87689bb761194f1fa5210cea2e8b9704c316e"
     end
   end
 
