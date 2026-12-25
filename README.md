@@ -62,7 +62,9 @@ To diagnose a running installation, use a second terminal with the same settings
 secret-share doctor --port 5050 --data-dir "$HOME/.secret-share"
 ```
 
-Version 2.3.1 uses a black background with charcoal surfaces in dark mode. Choose Language or Idioma to follow the browser again. After `brew upgrade secret-share`, stop the old server and restart with the same data directory. Run `secret-share check --port 5050` again. Use the matching executable for servers through 2.0.2, which lack the readiness header.
+To upgrade to [2.3.2](https://github.com/JuanFontes/one-time-secret-share/releases/tag/v2.3.2), stop the server, run `brew update && brew upgrade secret-share` and restart with the same data directory. Run `secret-share check --port 5050` again. Use the matching executable for servers through 2.0.2, which lack the readiness header.
+
+The [Docker Compose download](https://github.com/JuanFontes/one-time-secret-share/blob/v2.3.2/docs/guide.md#docker-compose) uses a separate volume. Keep using your Homebrew data directory for any pending links.
 
 ## Shell completion
 
